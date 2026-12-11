@@ -1,0 +1,326 @@
+[
+ {
+  "qid": "Q10",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.5,
+  "steps": 1,
+  "err": null,
+  "answer": "**256**  This counts all support tickets with status \"open\" as of today, 2026-12-10."
+ },
+ {
+  "qid": "Q10",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.3,
+  "steps": 1,
+  "err": null,
+  "answer": "**256 open support tickets** \u00e2\u0080\u0094 based on tickets with status \"open\" as of 2026-12-10."
+ },
+ {
+  "qid": "Q10",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.5,
+  "steps": 1,
+  "err": null,
+  "answer": "**256**  This is the count of support tickets with status \"open\" as of 2026-12-10."
+ },
+ {
+  "qid": "Q10",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**256 open support tickets.** This is the count of all tickets with status \"open\" as of 2026-12-10."
+ },
+ {
+  "qid": "Q02",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**$673,182.84**  This is net revenue (paid invoices, net of discounts/refunds, excluding test accounts) for fiscal Q3 FY"
+ },
+ {
+  "qid": "Q02",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**$673,182.84**  This is net revenue from paid invoices (after discounts/refunds, excluding test accounts) for fiscal Q3"
+ },
+ {
+  "qid": "Q02",
+  "path": "governed",
+  "ok": true,
+  "secs": 11.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**$673,182.84**  This is based on paid invoices (net of discounts and refunds, excluding test accounts) dated from Augus"
+ },
+ {
+  "qid": "Q02",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**$673,182.84**  This is based on paid invoices (net of discounts/refunds, excluding test accounts) for fiscal Q3 FY2026"
+ },
+ {
+  "qid": "Q01",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.7,
+  "steps": 1,
+  "err": null,
+  "answer": "$1,958,802.15 \u00e2\u0080\u0094 This is net revenue (paid invoices after discounts and refunds, excluding test accounts) for FY2026 (F"
+ },
+ {
+  "qid": "Q01",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "$1,958,802.15 \u00e2\u0080\u0094 This reflects paid invoices (net of discounts/refunds, excluding test accounts) for FY2026 (Feb 1, 202"
+ },
+ {
+  "qid": "Q01",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**$1,958,802.15**  This is net revenue (paid invoices, net of discounts/refunds, excluding test accounts) for FY2026 (Fe"
+ },
+ {
+  "qid": "Q01",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**$1,958,802.15**  This is Finance net revenue (paid invoices after discounts/refunds, excluding test accounts) for FY20"
+ },
+ {
+  "qid": "Q09",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**69**  This counts all non-test customer accounts in the Enterprise segment, regardless of active status. Let me know i"
+ },
+ {
+  "qid": "Q09",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.1,
+  "steps": 1,
+  "err": null,
+  "answer": "69  This counts all non-test customer accounts in the Enterprise segment as of 2026-12-10 (not filtered by activity stat"
+ },
+ {
+  "qid": "Q09",
+  "path": "governed",
+  "ok": true,
+  "secs": 15.7,
+  "steps": 1,
+  "err": null,
+  "answer": "**69**  This counts all non-test accounts in the Enterprise segment as of today. (Note: if you want \"active\" customers s"
+ },
+ {
+  "qid": "Q09",
+  "path": "governed",
+  "ok": true,
+  "secs": 14.3,
+  "steps": 1,
+  "err": null,
+  "answer": "**69 Enterprise customer accounts** \u00e2\u0080\u0094 this is the total count of real (non-test) Enterprise accounts; of these, 54 are"
+ },
+ {
+  "qid": "Q05",
+  "path": "governed",
+  "ok": true,
+  "secs": 17.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**184 active customers**  This counts distinct accounts with any sales activity (calls, emails, demos, or meetings) in t"
+ },
+ {
+  "qid": "Q05",
+  "path": "governed",
+  "ok": true,
+  "secs": 16.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**184**  This is the count of distinct accounts with any sales activity (calls, emails, demos, or meetings) in the 90 da"
+ },
+ {
+  "qid": "Q05",
+  "path": "governed",
+  "ok": true,
+  "secs": 13,
+  "steps": 1,
+  "err": null,
+  "answer": "**184**  This counts distinct customer accounts with any recorded sales activity between 2026-09-11 and 2026-12-10 (the "
+ },
+ {
+  "qid": "Q05",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.5,
+  "steps": 1,
+  "err": null,
+  "answer": "**184 active customers**  This counts distinct accounts with at least one sales activity (call, email, demo, or meeting)"
+ },
+ {
+  "qid": "Q03",
+  "path": "governed",
+  "ok": true,
+  "secs": 14.3,
+  "steps": 1,
+  "err": null,
+  "answer": "**390**  This is the total count of all real customer accounts (excluding test accounts) as of 2026-12-10. Note: 306 are"
+ },
+ {
+  "qid": "Q03",
+  "path": "governed",
+  "ok": true,
+  "secs": 13.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**390** \u00e2\u0080\u0094 This is the total count of all real customer accounts (test accounts excluded), as of 2026-12-10."
+ },
+ {
+  "qid": "Q03",
+  "path": "governed",
+  "ok": true,
+  "secs": 13.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**390 customers**  This counts all real customer accounts in the accounts table (test accounts excluded)."
+ },
+ {
+  "qid": "Q03",
+  "path": "governed",
+  "ok": true,
+  "secs": 16.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**390**  This is the total count of real customer accounts (test accounts excluded), regardless of active status. Let me"
+ },
+ {
+  "qid": "Q04",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.2,
+  "steps": 1,
+  "err": null,
+  "answer": "**306**  This counts distinct customers with at least one paid invoice (excluding void/test invoices) dated between 2025"
+ },
+ {
+  "qid": "Q04",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**306**  This counts distinct customer accounts with at least one paid invoice between 2025-12-10 and 2026-12-10 (exclud"
+ },
+ {
+  "qid": "Q04",
+  "path": "governed",
+  "ok": true,
+  "secs": 13.7,
+  "steps": 1,
+  "err": null,
+  "answer": "**306 active customers**  I counted distinct accounts with at least one paid invoice between 2025-12-10 and 2026-12-10 ("
+ },
+ {
+  "qid": "Q04",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**306 active customers**  This counts distinct accounts with at least one paid invoice dated between 2025-12-10 and 2026"
+ },
+ {
+  "qid": "Q06",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.3,
+  "steps": 1,
+  "err": null,
+  "answer": "339  I queried the EventIntel events data for events with a start date after today (2026-12-10) / status \"UPCOMING.\""
+ },
+ {
+  "qid": "Q06",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.3,
+  "steps": 1,
+  "err": null,
+  "answer": "**339 upcoming events** \u00e2\u0080\u0094 this counts events with a start date after today (2026-12-10), matching the catalog's UPCOMI"
+ },
+ {
+  "qid": "Q06",
+  "path": "governed",
+  "ok": true,
+  "secs": 10,
+  "steps": 1,
+  "err": null,
+  "answer": "**339**  I queried the events catalog for distinct events with a start date after today (2026-12-10), which also matched"
+ },
+ {
+  "qid": "Q06",
+  "path": "governed",
+  "ok": true,
+  "secs": 9,
+  "steps": 1,
+  "err": null,
+  "answer": "339  I queried the EventIntel events data for events with a start date after today (2026-12-10) and found 339 upcoming eve"
+ },
+ {
+  "qid": "Q07",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.2,
+  "steps": 1,
+  "err": null,
+  "answer": "43  I queried events in the \"AI & Data\" category with a start date after today (2026-12-10) / status UPCOMING."
+ },
+ {
+  "qid": "Q07",
+  "path": "governed",
+  "ok": true,
+  "secs": 14.1,
+  "steps": 1,
+  "err": null,
+  "answer": "**43**  I counted events in the \"AI & Data\" category with a start date after today (2026-12-10), confirmed as \"UPCOMING\""
+ },
+ {
+  "qid": "Q07",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "**43**  This is the count of events in the \"AI & Data\" category with a start date after today (2026-12-10), confirmed by"
+ },
+ {
+  "qid": "Q07",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.3,
+  "steps": 1,
+  "err": null,
+  "answer": "**43**  I queried the events catalog for events in the \"AI & Data\" category with status marked as UPCOMING."
+ }
+]

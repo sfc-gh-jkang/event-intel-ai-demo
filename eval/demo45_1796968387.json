@@ -1,0 +1,386 @@
+[
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers**\n\nI used Finance's definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis is the count of customer accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306** (Finance definition) or **184** (Sales definition)\n\n\"Active customer\" has two definitions: Finance counts customers with at least one paid invoice in the last 12 months (306), while Sales counts customers with a sales touch in the last 90 days (184).",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers**\n\nThis uses the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis uses the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306** active customers \u00e2\u0080\u0094 using the Finance definition (at least one paid invoice in the last 12 months), which is the standard reporting metric.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition: at least one paid invoice in the last 12 months); note Sales' definition (sales activity in last 90 days) counts 184.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "306\n\nThis uses the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis is based on the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "306\n\nI used the Finance definition (accounts with at least one paid invoice in the last 12 months, as of 2026-12-10) as the headline active customer count.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition) \u00e2\u0080\u0094 accounts with at least one paid invoice in the last 12 months as of 2026-12-10; note Sales uses a different definition (activity in last 90 days) yielding 184.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306** (Finance definition) \u00e2\u0080\u0094 this counts accounts with at least one paid invoice in the last 12 months as of 2026-12-10; note the Sales definition (activity in last 90 days) gives 184 instead.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis is based on the Finance definition of active customers: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "306 active customers (Finance definition).\n\nThis counts customers with at least one paid invoice in the last 12 months. Note: using the Sales engagement definition (activity in the last 90 days) instead gives 184.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nBased on the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers**\n\nThis is based on accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition) \u00e2\u0080\u0094 customers with at least one paid invoice in the last 12 months, as of 2026-12-10, excluding test accounts. (Note: by the Sales definition\u00e2\u0080\u0094activity in the last 90 days\u00e2\u0080\u0094the count is 184.)",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition: accounts with at least one paid invoice in the last 12 months, as of 2026-12-10). Note: there's an alternate Sales definition (active sales engagement in last 90 days) that gives 184 customers.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers**\n\nThis uses Finance's definition: a customer with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition) \u00e2\u0080\u0094 accounts with at least one paid invoice in the last 12 months as of 2026-12-10; note Sales defines \"active\" differently (184, based on activity in the last 90 days).",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers**\n\nThis uses the Finance definition: accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition: accounts with at least one paid invoice in the last 12 months, as of 2026-12-10).\n\nNote: there's also a Sales-engagement definition yielding 184 active customers (any sales activity in the last 90 days) \u00e2\u0080\u0094 let me know if you'd prefer that metric instead.",
+  "ok": true
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis reflects accounts with at least one paid invoice in the last 12 months (as of 2026-12-10), using Finance's active customer definition and excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "naive",
+  "q": "How many active customers do we have?",
+  "answer": "**306**\n\nThis is the count of accounts with at least one paid invoice in the last 12 months (2025-12-10 to 2026-12-10), excluding test accounts.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance-active) / 184 (Sales-active)**\n\nI pulled two definitions since \"active\" wasn't specified: 306 is accounts with a paid invoice in the last 12 months, and 184 is accounts with sales activity (calls/emails/demos/meetings) in the last 90 days.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "There are two possible answers depending on definition:\n\n- **306** active customers \u00e2\u0080\u0094 Finance definition (accounts with at least one paid invoice in the last 12 months).\n- **184** active customers \u00e2\u0080\u0094 Sales definition (accounts with any sales activity\u00e2\u0080\u0094calls, emails, demos, or meetings\u00e2\u0080\u0094in the last 90 days).\n\nI used EventIntel's governed definitions as of 2026-12-10, excluding test accounts; let me know which one you need for your purpose.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition: at least one paid invoice in the last 12 months) \u00e2\u0080\u0094 or **184** if using the Sales definition (any sales activity in the last 90 days). Let me know which definition you'd like to use going forward.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance-active) / 184 (Sales-active)**\n\nFinance-active = customers with at least one paid invoice in the last 12 months (306); Sales-active = customers with sales activity in the last 90 days (184) \u00e2\u0080\u0094 since \"active customer\" has two definitions in the data, both are shown.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance) / 184 (Sales)** \u00e2\u0080\u0094 Finance counts accounts with a paid invoice in the last 12 months (306), while Sales counts accounts with sales activity in the last 90 days (184); test accounts are excluded from both.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 (Finance definition) / 184 (Sales definition)\n\nThere are two possible definitions: 306 customers had at least one paid invoice in the last 12 months (Finance view), while 184 customers had sales activity (call, email, demo, or meeting) in the last 90 days (Sales view). Let me know which definition you'd like me to use going forward.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 active customers** (Finance definition) \u00e2\u0080\u0094 accounts with at least one paid invoice in the last 12 months, as of 2026-12-10.\n\nNote: there's also a Sales-activity definition giving **184 active customers** (accounts with calls/emails/demos/meetings in the last 90 days) \u00e2\u0080\u0094 let me know if you'd prefer that one instead.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 (Finance definition) / 184 (Sales definition)\n\nThere are two definitions of \"active customer\" in our data: 306 customers with at least one paid invoice in the last 12 months (Finance definition), or 184 customers with sales activity (calls, emails, demos, meetings) in the last 90 days (Sales definition).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance) / 184 (Sales)** \u00e2\u0080\u0094 Finance counts accounts with at least one paid invoice in the last 12 months (306), while Sales counts accounts with any sales activity (calls, emails, demos, meetings) in the last 90 days (184); test accounts are excluded from both, as of 2026-12-10.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (finance definition) / 184 (sales definition)** \u00e2\u0080\u0094 Finance counts accounts with a paid invoice in the last 12 months (306), while Sales counts accounts with activity (calls, emails, demos, meetings) in the last 90 days (184); test accounts excluded from both, as of 2026-12-10.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance) / 184 (Sales)** \u00e2\u0080\u0094 \"active customers\" has two definitions: Finance counts accounts with a paid invoice in the last 12 months (306), while Sales counts accounts with any sales activity in the last 90 days (184).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306** (Finance: paid invoice in last 12 months) or **184** (Sales: activity in last 90 days) \u00e2\u0080\u0094 depends on definition; I used accounts with recent paid invoices vs. recent sales activity, respectively.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 (Finance-active) / 184 (Sales-active) \u00e2\u0080\u0094 There are two definitions: 306 accounts had at least one paid invoice in the last 12 months (finance-active), while 184 accounts had sales activity (calls, emails, demos, meetings) in the last 90 days (sales-active).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 (Finance definition) / 184 (Sales definition)\n\nThere are two valid readings: 306 customers with at least one paid invoice in the last 12 months (billing-based), or 184 customers with sales activity (calls, emails, demos, meetings) in the last 90 days (engagement-based). Let me know which definition you want if you need a single number.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 active customers (finance definition) / 184 active customers (sales definition).\n\nI used two definitions since \"active\" is ambiguous: 306 is accounts with at least one paid invoice in the last 12 months, while 184 is accounts with sales activity in the last 90 days (both excluding test accounts).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance) / 184 (Sales)** \u00e2\u0080\u0094 \"active customer\" has two definitions as of 2026-12-10: Finance active customers (306) are those with at least one paid invoice in the last 12 months, while Sales active customers (184) are those with sales activity (calls, emails, demos, or meetings) in the last 90 days.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306** (Finance definition) / **184** (Sales definition)\n\nI used EventIntel's business data: Finance counts accounts with at least one paid invoice in the last 12 months (306), while Sales counts accounts with any sales activity (calls, emails, demos, meetings) in the last 90 days (184) \u00e2\u0080\u0094 both as of 2026-12-10.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance) / 184 (Sales)**\n\nThere are two definitions of \"active customer\": 306 accounts have had at least one paid invoice in the last 12 months (Finance view), while 184 accounts have had sales activity (calls, emails, demos, meetings) in the last 90 days (Sales view).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306** active customers (finance definition) or **184** (sales definition) \u00e2\u0080\u0094 I pulled both since \"active\" has two meanings in the data: 306 = accounts with a paid invoice in the last 12 months; 184 = accounts with sales activity (calls/emails/demos/meetings) in the last 90 days. Let me know which definition you want to use going forward.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (finance) / 184 (sales engagement)** \u00e2\u0080\u0094 There are two definitions of \"active customer\": 306 accounts had at least one paid invoice in the last 12 months (finance definition), while 184 accounts had sales activity (calls, emails, demos, meetings) in the last 90 days (sales engagement definition).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance definition) / 184 (Sales definition)** \u00e2\u0080\u0094 Finance counts accounts with at least one paid invoice in the last 12 months; Sales counts accounts with any sales activity (calls, emails, demos, meetings) in the last 90 days. Let me know which definition you'd like to use going forward.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "306 (Finance definition) / 184 (Sales definition)\n\nThere are two possible definitions: 306 active customers by Finance's definition (accounts with at least one paid invoice in the last 12 months), and 184 by Sales' definition (accounts with sales activity in the last 90 days) \u00e2\u0080\u0094 let me know which one you need.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306** active customers (finance definition: customers with at least one paid invoice in the last 12 months, the official definition for revenue reporting \u00e2\u0080\u0094 there's also a sales-activity-based definition of 184, based on activity in the last 90 days, if that's what you need instead).",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "How many active customers do we have?",
+  "answer": "**306 (Finance definition) / 184 (Sales definition)**\n\nEventIntel tracks \"active customers\" two ways: 306 is the count of customers with at least one paid invoice in the last 12 months (Finance definition), while 184 is the count with sales activity (calls, emails, demos, or meetings) in the last 90 days (Sales definition); test accounts are excluded from both.",
+  "ok": true
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "I don't have an exact figure/policy to give \u00e2\u0080\u0094 no number available.\n\nI can't access internal policy documents, only EventIntel's structured business data (revenue, billing, sales activity, and support ticket records). I have no source that defines a \"billing support ticket policy.\" If you need that, check your support/finance policy docs, or if you share the policy text, I can summarize it. I can, however, pull data on billing-related support tickets (volumes, categories, priority, resolution times) if that would help instead.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "No specific number available \u00e2\u0080\u0094 this isn't something I can retrieve.\n\nI don't have access to internal policy documents; the EventIntel data tool only covers quantitative data (revenue, sales activity, support ticket records, and events). For the actual written policy on billing support tickets, please check your internal knowledge base or ask your Support/Finance operations team. I can, however, pull data on billing-related tickets (volumes, priorities, resolution times, etc.) if that would help instead.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "I don't have a number to give you: there is no documented \"policy\" on billing support tickets in the EventIntel data I can access (I can only query event/revenue/sales/support-ticket data, not policy documents). I can pull data on billing ticket volume, trends, or resolution times if that's helpful instead.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "No specific number available \u00e2\u0080\u0094 this isn't a data query I can answer. I don't have access to internal policy documents; my tools only query structured business data (revenue, sales activity, support ticket records, and events). For the actual billing support ticket policy, please check your internal knowledge base/support playbook or ask the Support or Finance operations team. If instead you want data like ticket volumes, resolution times, or ticket breakdowns by category, let me know and I can pull that.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "No specific number available \u00e2\u0080\u0094 I don't have access to a billing support ticket policy document. My data access covers structured metrics like revenue, ticket volume, resolution times, and ticket breakdowns by status/priority/account, but not internal policy text. If you'd like, I can pull data on billing ticket volume, resolution times, or which accounts raise the most billing tickets instead.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "I don't have access to internal policy documents\u00e2\u0080\u0094my tool only queries EventIntel's business data (revenue, customers, sales activity, support tickets, and events), not company policy text. If you're looking for ticket statistics or trends related to billing support tickets (e.g., volume, resolution time, status), I can pull that. Could you clarify what you'd like to know?",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "No specific number available \u00e2\u0080\u0094 I don't have access to internal policy documents, only billing/support ticket data (volumes, categories, priorities, resolution times). If you'd like, I can pull data on billing-related support tickets instead, or you can share the policy document for me to summarize.",
+  "ok": false
+ },
+ {
+  "path": "governed",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "No number available \u00e2\u0080\u0094 I don't have access to a policy document on billing support tickets; my tools only query EventIntel business data (revenue, customers, sales activity, support tickets, events), not internal policy documentation. I can pull billing-ticket data (volume, resolution times, etc.) if that would help instead.",
+  "ok": false
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "1 business day \u00e2\u0080\u0094 Billing tickets receive priority handling and must be answered within one business day.\n\nThis is based on the \"Support Ticket Handling\" policy doc, which defines Billing as one of four ticket categories (covering payment and invoice-related issues) and specifies priority, one-business-day response times for them.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**1 business day** \u00e2\u0080\u0094 Billing tickets (payment/invoice-related issues) receive priority handling and must be answered within one business day, per the Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "1 business day \u00e2\u0080\u0094 Billing tickets (payment/invoice issues) receive priority handling and must be answered within one business day, per the Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**1 business day** \u00e2\u0080\u0094 Billing tickets (payment/invoice issues) get priority handling and must be answered within one business day, per EventIntel's Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**One business day** \u00e2\u0080\u0094 Billing tickets (payment and invoice-related issues) receive priority handling and must be answered within one business day, per EventIntel's Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**1 business day** \u00e2\u0080\u0094 Billing tickets (payment/invoice issues) receive priority handling and are answered within one business day, per the Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**1 business day** \u00e2\u0080\u0094 Billing tickets (payment and invoice-related issues) receive priority handling and must be answered within one business day, per EventIntel's Support Ticket Handling policy.",
+  "ok": true
+ },
+ {
+  "path": "vera",
+  "q": "What is our policy on billing support tickets?",
+  "answer": "**1 business day** \u00e2\u0080\u0093 that's the required response time for billing tickets (payment/invoice issues), which get priority handling per EventIntel's Support Ticket Handling policy.",
+  "ok": true
+ }
+]

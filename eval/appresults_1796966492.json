@@ -1,0 +1,326 @@
+[
+ {
+  "qid": "Q10",
+  "path": "raw",
+  "ok": false,
+  "secs": 37.8,
+  "steps": 3,
+  "err": null,
+  "answer": "**263**  This is the count of rows in RAW.SUPPORT_TICKETS where STATUS = 'open'."
+ },
+ {
+  "qid": "Q10",
+  "path": "raw",
+  "ok": false,
+  "secs": 39.2,
+  "steps": 3,
+  "err": null,
+  "answer": "**263**  I counted rows in `SUPPORT_TICKETS` where `STATUS = 'open'`."
+ },
+ {
+  "qid": "Q10",
+  "path": "raw",
+  "ok": false,
+  "secs": 30,
+  "steps": 2,
+  "err": null,
+  "answer": "263  I counted rows in SUPPORT_TICKETS where STATUS = 'open'."
+ },
+ {
+  "qid": "Q10",
+  "path": "raw",
+  "ok": false,
+  "secs": 36,
+  "steps": 3,
+  "err": null,
+  "answer": "263  I counted rows in SUPPORT_TICKETS where STATUS = 'open'."
+ },
+ {
+  "qid": "Q02",
+  "path": "raw",
+  "ok": false,
+  "secs": 61.7,
+  "steps": 5,
+  "err": null,
+  "answer": "**$617,241.99**  This is the net revenue (AMOUNT \u00e2\u0088\u0092 DISCOUNT \u00e2\u0088\u0092 REFUND) for PAID invoices with invoice dates between 2"
+ },
+ {
+  "qid": "Q02",
+  "path": "raw",
+  "ok": false,
+  "secs": 60.4,
+  "steps": 5,
+  "err": null,
+  "answer": "**$617,241.99**  This is the net revenue (Amount \u00e2\u0088\u0092 Discount \u00e2\u0088\u0092 Refund) from paid invoices in EVENTINTEL_DEMO.RAW.INVOIC"
+ },
+ {
+  "qid": "Q02",
+  "path": "raw",
+  "ok": false,
+  "secs": 52.2,
+  "steps": 5,
+  "err": null,
+  "answer": "**$617,241.99**  I calculated net revenue (AMOUNT \u00e2\u0088\u0092 DISCOUNT \u00e2\u0088\u0092 REFUND) from RAW.INVOICES for PAID invoices with INVO"
+ },
+ {
+  "qid": "Q02",
+  "path": "raw",
+  "ok": false,
+  "secs": 47.2,
+  "steps": 5,
+  "err": null,
+  "answer": "**$617,241.99**  I assumed EventIntel's fiscal year aligns with the calendar year, so FY2026 Q3 = July 1 \u00e2\u0080\u0093 Sept 30, 2026"
+ },
+ {
+  "qid": "Q01",
+  "path": "raw",
+  "ok": false,
+  "secs": 39.1,
+  "steps": 4,
+  "err": null,
+  "answer": "**2210875.72**  This is net revenue (AMOUNT \u00e2\u0088\u0092 DISCOUNT \u00e2\u0088\u0092 REFUND) from PAID invoices in the INVOICES table dated betw"
+ },
+ {
+  "qid": "Q01",
+  "path": "raw",
+  "ok": false,
+  "secs": 37.9,
+  "steps": 4,
+  "err": null,
+  "answer": "**$2,210,875.72**  This is the sum of (Amount \u00e2\u0088\u0092 Discount \u00e2\u0088\u0092 Refund) for all PAID invoices with invoice dates in calen"
+ },
+ {
+  "qid": "Q01",
+  "path": "raw",
+  "ok": false,
+  "secs": 40.7,
+  "steps": 4,
+  "err": null,
+  "answer": "**$2,210,875.72**  This is the sum of (Amount \u00e2\u0088\u0092 Discount \u00e2\u0088\u0092 Refund) for all PAID invoices with an invoice date in cal"
+ },
+ {
+  "qid": "Q01",
+  "path": "raw",
+  "ok": false,
+  "secs": 49.4,
+  "steps": 5,
+  "err": null,
+  "answer": "**$2,210,875.72**  I summed (AMOUNT \u00e2\u0088\u0092 DISCOUNT \u00e2\u0088\u0092 REFUND) for all invoices with STATUS = 'PAID' dated between 2026\u00e2\u0080\u0091"
+ },
+ {
+  "qid": "Q09",
+  "path": "raw",
+  "ok": false,
+  "secs": 26.6,
+  "steps": 3,
+  "err": null,
+  "answer": "70  I queried the ACCOUNTS table in EVENTINTEL_DEMO.RAW, grouping by SEGMENT, and found 70 accounts with SEGMENT = 'Enterp"
+ },
+ {
+  "qid": "Q09",
+  "path": "raw",
+  "ok": false,
+  "secs": 26.3,
+  "steps": 3,
+  "err": null,
+  "answer": "70  I queried the ACCOUNTS table and counted rows where SEGMENT = 'Enterprise'."
+ },
+ {
+  "qid": "Q09",
+  "path": "raw",
+  "ok": false,
+  "secs": 26.6,
+  "steps": 3,
+  "err": null,
+  "answer": "**70**  I counted rows in EVENTINTEL_DEMO.RAW.ACCOUNTS where SEGMENT = 'Enterprise'."
+ },
+ {
+  "qid": "Q09",
+  "path": "raw",
+  "ok": false,
+  "secs": 26.8,
+  "steps": 3,
+  "err": null,
+  "answer": "70  I queried the ACCOUNTS table and counted rows where SEGMENT = 'Enterprise'."
+ },
+ {
+  "qid": "Q05",
+  "path": "raw",
+  "ok": false,
+  "secs": 28.9,
+  "steps": 4,
+  "err": null,
+  "answer": "**188**  I counted distinct ACCOUNT_IDs in SALES_ACTIVITY with an ACTIVITY_DATE within the last 90 days (2026-09-11 thro"
+ },
+ {
+  "qid": "Q05",
+  "path": "raw",
+  "ok": true,
+  "secs": 39.6,
+  "steps": 5,
+  "err": null,
+  "answer": "**184**  I counted distinct non-test accounts in SALES_ACTIVITY with at least one activity record dated between 2026-09-"
+ },
+ {
+  "qid": "Q05",
+  "path": "raw",
+  "ok": false,
+  "secs": 26.3,
+  "steps": 3,
+  "err": null,
+  "answer": "**188**  I counted distinct ACCOUNT_IDs in RAW.SALES_ACTIVITY with an ACTIVITY_DATE between 2026-09-11 and 2026-12-10 (t"
+ },
+ {
+  "qid": "Q05",
+  "path": "raw",
+  "ok": false,
+  "secs": 29.3,
+  "steps": 4,
+  "err": null,
+  "answer": "**188**  I counted distinct ACCOUNT_IDs in SALES_ACTIVITY with an ACTIVITY_DATE within the last 90 days (2026-09-11 to 2"
+ },
+ {
+  "qid": "Q03",
+  "path": "raw",
+  "ok": true,
+  "secs": 27,
+  "steps": 3,
+  "err": null,
+  "answer": "**390**  I counted rows in the ACCOUNTS table (400 total), excluding 10 flagged as test accounts (IS_TEST = TRUE), to ge"
+ },
+ {
+  "qid": "Q03",
+  "path": "raw",
+  "ok": true,
+  "secs": 26.2,
+  "steps": 3,
+  "err": null,
+  "answer": "**390**  I counted rows in the ACCOUNTS table excluding test accounts (IS_TEST = TRUE); the raw total is 400, but 390 ar"
+ },
+ {
+  "qid": "Q03",
+  "path": "raw",
+  "ok": false,
+  "secs": 18.7,
+  "steps": 2,
+  "err": null,
+  "answer": "400 customers.  This is based on the row count of the ACCOUNTS table, which represents EventIntel's customer accounts."
+ },
+ {
+  "qid": "Q03",
+  "path": "raw",
+  "ok": true,
+  "secs": 27.4,
+  "steps": 3,
+  "err": null,
+  "answer": "390  I counted rows in RAW.ACCOUNTS excluding test accounts (IS_TEST = TRUE); the total including test accounts is 400."
+ },
+ {
+  "qid": "Q04",
+  "path": "raw",
+  "ok": true,
+  "secs": 44.9,
+  "steps": 5,
+  "err": null,
+  "answer": "**306**  I counted distinct non-test accounts in ACCOUNTS with at least one invoice marked STATUS = 'PAID' in INVOICES d"
+ },
+ {
+  "qid": "Q04",
+  "path": "raw",
+  "ok": true,
+  "secs": 35.8,
+  "steps": 4,
+  "err": null,
+  "answer": "**306**  I counted distinct ACCOUNT_IDs in RAW.INVOICES with STATUS = 'PAID' and INVOICE_DATE between 2025-12-10 and 202"
+ },
+ {
+  "qid": "Q04",
+  "path": "raw",
+  "ok": true,
+  "secs": 34.5,
+  "steps": 4,
+  "err": null,
+  "answer": "**306**  I counted distinct ACCOUNT_IDs in RAW.INVOICES with STATUS = 'PAID' and INVOICE_DATE between 2025-12-10 and 202"
+ },
+ {
+  "qid": "Q04",
+  "path": "raw",
+  "ok": true,
+  "secs": 33,
+  "steps": 4,
+  "err": null,
+  "answer": "**306**  I counted distinct ACCOUNT_IDs in EVENTINTEL_DEMO.RAW.INVOICES with STATUS = 'PAID' and INVOICE_DATE between 2025"
+ },
+ {
+  "qid": "Q06",
+  "path": "raw",
+  "ok": true,
+  "secs": 25,
+  "steps": 3,
+  "err": null,
+  "answer": "**339**  I counted rows in EVENTINTEL_DEMO.RAW.EVENTS where START_DATE is after today (2026-12-10)."
+ },
+ {
+  "qid": "Q06",
+  "path": "raw",
+  "ok": true,
+  "secs": 24.6,
+  "steps": 3,
+  "err": null,
+  "answer": "**339**  I counted rows in EVENTINTEL_DEMO.RAW.EVENTS where START_DATE is after today (2026-12-10)."
+ },
+ {
+  "qid": "Q06",
+  "path": "raw",
+  "ok": true,
+  "secs": 28.7,
+  "steps": 3,
+  "err": null,
+  "answer": "**339**  I counted rows in EVENTINTEL_DEMO.RAW.EVENTS where START_DATE is after today's date (2026-12-10)."
+ },
+ {
+  "qid": "Q06",
+  "path": "raw",
+  "ok": true,
+  "secs": 9.4,
+  "steps": 1,
+  "err": null,
+  "answer": "**339**  I counted rows in RAW.EVENTS where START_DATE is after today's date (2026-12-10)."
+ },
+ {
+  "qid": "Q07",
+  "path": "raw",
+  "ok": true,
+  "secs": 45.6,
+  "steps": 5,
+  "err": null,
+  "answer": "**43**  I counted rows in EVENTINTEL_DEMO.RAW.EVENTS where CATEGORY = 'AI & Data' and START_DATE is after today (2026-12-1"
+ },
+ {
+  "qid": "Q07",
+  "path": "raw",
+  "ok": true,
+  "secs": 45.4,
+  "steps": 5,
+  "err": null,
+  "answer": "**43**  This counts rows in EVENTINTEL_DEMO.RAW.EVENTS where CATEGORY = 'AI & Data' and START_DATE is after today (2026-12"
+ },
+ {
+  "qid": "Q07",
+  "path": "raw",
+  "ok": true,
+  "secs": 38.5,
+  "steps": 4,
+  "err": null,
+  "answer": "**43**  I counted rows in EVENTS where CATEGORY = 'AI & Data' and START_DATE is after today (2026-12-10)."
+ },
+ {
+  "qid": "Q07",
+  "path": "raw",
+  "ok": true,
+  "secs": 36.8,
+  "steps": 4,
+  "err": null,
+  "answer": "**43**  I queried the EVENTS table in EVENTINTEL_DEMO.RAW for rows where CATEGORY = 'AI & Data' and START_DATE is after to"
+ }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EventIntel AI on Snowflake">
+  <rect width="64" height="64" rx="10" fill="#f3eee4"/>
+  <path d="M10 18h44M10 28h44M10 38h44M10 48h44" stroke="#d6ccb6" stroke-width="1.5"/>
+  <path d="M16 36l9 9 23-26" fill="none" stroke="#1f4e3d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="40" width="10" height="10" rx="1.5" fill="#b3361d"/>
+</svg>

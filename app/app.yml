@@ -1,0 +1,39 @@
+version: 2
+
+name: EVENTINTEL_AI_DEMO
+database: EVENTINTEL_DEMO
+schema: APP
+query_warehouse: EVENTINTEL_WH
+compute_resource: SERVERLESS
+
+label: "EventIntel AI on Snowflake"
+description: "One screen to compare how Claude reaches Snowflake data: raw SQL versus a governed Cortex Agent, plus AI Functions, ambiguous definitions and agents with documents."
+icon: "public/icon.svg"
+
+runtime: node
+
+install:
+  commands:
+    - ["npm", "ci", "--include=dev"]
+
+build:
+  commands:
+    - ["npm", "run", "build"]
+    - ["cp", "-r", ".next/static", ".next/standalone/.next/static"]
+    - ["cp", "-r", "public", ".next/standalone/public"]
+    - ["rm", "-rf", "node_modules", ".next/node_modules", ".next/cache"]
+
+run:
+  command: ["node", ".next/standalone/server.js"]
+
+health_check: /status
+
+ignore:
+  - node_modules
+  - .env*
+  - __pycache__
+  - "*.pyc"
+  - .next
+  - .git
+  - snowflake.log
+  - app.yml.builder

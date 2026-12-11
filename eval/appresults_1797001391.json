@@ -1,0 +1,218 @@
+[
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 34.6,
+  "steps": 4,
+  "err": null,
+  "answer": "**1139**  I counted the distinct COMPANY_ID values in the EVENT_SPONSORS table, which links companies to the events they"
+ },
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 20.8,
+  "steps": 2,
+  "err": null,
+  "answer": "**1139**  I counted the distinct COMPANY_ID values in the EVENT_SPONSORS table."
+ },
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 21,
+  "steps": 2,
+  "err": null,
+  "answer": "**1139**  I counted distinct COMPANY_ID values in the EVENT_SPONSORS table."
+ },
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 21.2,
+  "steps": 2,
+  "err": null,
+  "answer": "**1139**  This is the count of distinct COMPANY_ID values in the EVENT_SPONSORS table, representing unique companies tha"
+ },
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 34.1,
+  "steps": 4,
+  "err": null,
+  "answer": "**1139**  I used the EVENT_SPONSORS table and counted distinct COMPANY_ID values."
+ },
+ {
+  "qid": "Q11",
+  "path": "raw",
+  "ok": false,
+  "secs": 20,
+  "steps": 2,
+  "err": null,
+  "answer": "**1139**  I counted the distinct COMPANY_ID values in the EVENT_SPONSORS table."
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**467**  I counted distinct sponsoring companies (by domain) across all events in the EventIntel catalog."
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.9,
+  "steps": 1,
+  "err": null,
+  "answer": "**467**  I queried the EventIntel event-sponsorship data and counted distinct sponsoring companies (deduplicated by domain"
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 12.5,
+  "steps": 1,
+  "err": null,
+  "answer": "**467**  I counted distinct companies (by domain) that appear as sponsors across all events in the catalog, both upcomin"
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "467  I counted distinct companies (by domain) that appear as sponsors across all events in the EventIntel catalog."
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.3,
+  "steps": 1,
+  "err": null,
+  "answer": "467  I counted distinct companies (by domain) that sponsor events across the full event catalog, past and upcoming."
+ },
+ {
+  "qid": "Q11",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.8,
+  "steps": 1,
+  "err": null,
+  "answer": "**467 companies**  I counted distinct companies (by domain) that appear as sponsors across all events in the EventIntel da"
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": true,
+  "secs": 45.7,
+  "steps": 6,
+  "err": null,
+  "answer": "**36** \u00e2\u0080\u0094 Ember Health sponsors the most events (36), based on counting distinct rows per company in EVENT_SPONSORS joi"
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": true,
+  "secs": 26.4,
+  "steps": 3,
+  "err": null,
+  "answer": "**36**  Ember Health sponsors the most events, with 36 distinct events, based on EVENT_SPONSORS joined to COMPANIES."
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": false,
+  "secs": 47.2,
+  "steps": 6,
+  "err": null,
+  "answer": "**10**  Apex Analytics (company_id 485) sponsors the most events, with 10 sponsorships in the EVENT_SPONSORS table."
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": false,
+  "secs": 37.2,
+  "steps": 5,
+  "err": null,
+  "answer": "**10**  Apex Analytics (company_id 485) sponsors the most events, with 10 distinct events, based on counting distinct EV"
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": true,
+  "secs": 34.9,
+  "steps": 4,
+  "err": null,
+  "answer": "**36**  Ember Health sponsors the most events, with 36 distinct events in the EVENT_SPONSORS table."
+ },
+ {
+  "qid": "Q12",
+  "path": "raw",
+  "ok": true,
+  "secs": 19,
+  "steps": 2,
+  "err": null,
+  "answer": "**36**  Ember Health sponsors the most events (36), based on counting rows in EVENT_SPONSORS grouped by company."
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "36 \u00e2\u0080\u0094 Ember Health sponsors the most events (36), based on a count of distinct events per company in the EventIntel catal"
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 11.2,
+  "steps": 1,
+  "err": null,
+  "answer": "**36 events** \u00e2\u0080\u0094 Ember Health (emberhealth.com) sponsors the most events, with 36 distinct events in the catalog."
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "36  Ember Health sponsors the most events, with 36 distinct events (counted by distinct event per company domain across "
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 9.7,
+  "steps": 1,
+  "err": null,
+  "answer": "36  Ember Health sponsors the most events, with 36 distinct events (counted by company domain across all dates)."
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 10.6,
+  "steps": 1,
+  "err": null,
+  "answer": "36  I counted distinct events sponsored per company (by domain, to avoid splitting totals across duplicate company IDs);"
+ },
+ {
+  "qid": "Q12",
+  "path": "governed",
+  "ok": true,
+  "secs": 11.6,
+  "steps": 1,
+  "err": null,
+  "answer": "36  This is the number of distinct events sponsored by Ember Health, the top sponsoring company, based on counting disti"
+ }
+]

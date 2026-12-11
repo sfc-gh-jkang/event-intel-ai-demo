@@ -1,0 +1,22 @@
+# Generated data (python3 seed/generate.py recreates it)
+out/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets and connection material
+config.env
+.env
+.env.*
+*.p8
+*.pem
+*.key
+credentials.json
+**/secrets/
+
+# Build output
+node_modules/
+.next/
+*.tsbuildinfo
+.snowflake/
+snowflake.log
